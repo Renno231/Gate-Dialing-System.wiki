@@ -9,7 +9,18 @@ In order to see nearby GDS controlled stargates, click on the scan button. This 
 
 ## Command bar
 In order to run a command, the prefix must be the present. Multiple commands can be run in sequence by doing ";close HomeGate ;dial HomeGate Homiesbase".
+Note: Names/glyphs that have a space must replace the space with an underscore. Ex: Leo Minor needs to be Leo_Minor. Glyphs do have partial recognition and are not case sensitive.
 
 ### Commands
-* dial/d name/index name/index
-* 
+* clear/clr/cls | clears the output window
+* dial/d name/index name/index | dials from gateA to gateB
+* add entry/address/adrs name/index MW/UN/PG glyph1, glyph2, glyph3 ... | adds or overwrites an entry by name or by index. requires at least 6 valid glyphs, Point of Origin not required.
+* delete/del/remove/rmv name/index | deletes entry by name or index
+* move name/index index | moves entry by name or index to new index
+* swap name/index name/index | swaps the two entries positions in the list if they exist
+* rename name/index name | renames a given entry by name or index to the provided name
+* edit name/index MW/PG/UN | prefills the add entry command with the existing glyph set of the entry specified for modification and overwriting
+* import ags | if the /ags/gateEntries.ff file exists, all non-duplicate entries will be imported into the GDS database
+* set speed true/on or false/off | sets the GDS configuration for speed dial to on or off
+* set range/radius int | sets the GDS configuration range for wireless communication
+* set port/channel int | sets the GDS configuration for the network port (only for advanced users)
