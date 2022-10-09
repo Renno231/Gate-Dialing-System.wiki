@@ -1,5 +1,5 @@
 # Welcome to the Gate-Dialing-System wiki!
-## Notice: IDC system not yet implemented. Also, for an unknown reason, some computers can use the autorun feature while others cannot.
+
 ## How To:
 GDS is a two part system that requires the clientinterface module which is designed for tablet usage but works on a normal stationary computer, and a gatecomputer module which is responsible for executing commands sent by an authorized clientinterface module. 
 
@@ -12,7 +12,7 @@ To run GDS (client or gate module) simply type in ``gds``.
 
 GDS Client Interface Tablet: In order to use GDS on a tablet a tier 2 Hard Drive must have OpenOS installed and then the GDS client. This can be done before assembly the normal way or after by putting the tablet inside of a charger connected to a computer. The tablet needs to be a tier 2 tablet with tier 2 components such as a Wireless Card, Tier 2 GPU, Internet Card (use card capacity upgrade), Tier 2 CPU, and Tier 2 or 2.5 Memory stick(s). Additional upgrades can be installed, don't forget to include a keyboard.
 
-GDS Gate Module: This requires at least tier 2 components (and OpenOS) but tier 3 is recommended for speed dialing. The gate requires 1 tier 2 stick of memory. Requires a tier 2 wireless card. With the autostart feature (has issues currently), the Gate Module does not require a GPU. Simply turn the computer on and the module will run. To add an IDC (not yet implemented), do ``edit /gds/IDCs.lua`` and type in some number equal to a name. Ex: ``1234=Renno231``. To change the settings such as the network port or set a whitelist (not yet implemented) do ``edit /gds/settings.lua``.
+GDS Gate Module: This requires at least tier 2 components (and OpenOS) but tier 3 is recommended for speed dialing. The gate requires 1 tier 2 stick of memory. Requires a tier 2 wireless card. With the autostart feature (has issues currently), the Gate Module does not require a GPU. Simply turn the computer on and the module will run. IDCs must be added manually to the ``settings.lua`` file in the /gds directory. In the future IDCs can be added by running ``gds idc number key``. To change the settings such as the network port or set a whitelist (not yet implemented) do ``edit /gds/settings.lua``.
 
 ## Command bar
 In order to run a command, the prefix must be the present. Multiple commands can be run in sequence by doing ``;close HomeGate ;dial HomeGate Homiesbase``. In the future the prefix will be made configurable.
@@ -22,6 +22,7 @@ Note: Names/glyphs that have a space must replace the space with an underscore. 
 * clear/clr/cls | clears the output window
 * dial/d name/index name/index | dials from gateA to gateB
 * add entry/address/adrs name/index MW/UN/PG glyph1, glyph2, glyph3 ... | adds or overwrites an entry by name or by index. requires at least 6 valid glyphs, Point of Origin not required.
+* add idc name/index IDC Key | adds or overwrites an IDC value of an entry, resulting in ``entry.IDCs[key] = IDC``. If the key is left blank, the key will be the username of the user that entered the command. When using the dial button, the IDC attached to the user (if present) will be sent. 
 * delete/del/remove/rmv name/index | deletes entry by name or index
 * move name/index index | moves entry by name or index to new index
 * swap name/index name/index | swaps the two entries positions in the list if they exist
