@@ -21,7 +21,7 @@ Note: Names/glyphs that have a space must replace the space with an underscore. 
 ### Commands
 * ``clear/clr/cls`` | clears the output window
 * ``dial/d name/index name/index`` | dials from gateA to gateB
-* ``add entry/address/adrs name/index MW/UN/PG glyph1, glyph2, glyph3 ...`` | adds or overwrites an entry by name or by index. requires at least 6 valid glyphs, Point of Origin not required.
+* ``add entry/address/adrs name/index MW/UN/PG glyph1 glyph2 glyph3 ...`` | adds or overwrites an entry by name or by index. requires at least 6 valid glyphs, Point of Origin not required.
 * ``add idc name/index IDC Key`` | adds or overwrites an IDC value of an entry, resulting in ``entry.IDCs[key] = IDC``. If the key is left blank, the key will be the username of the user that entered the command. When using the dial button, the IDC attached to the user (if present) will be sent. 
 * ``delete/del/remove/rmv name/index`` | deletes entry by name or index
 * ``move name/index index`` | moves entry by name or index to new index
