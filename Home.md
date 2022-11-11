@@ -27,7 +27,7 @@ Note: Names/glyphs that have a space must replace the space with an underscore. 
 * ``move name/index index`` | moves entry by name or index to new index
 * ``swap name/index name/index`` | swaps the two entries positions in the list if they exist
 * ``rename name/index name`` | renames a given entry by name or index to the provided name
-* ``edit name/index MW/PG/UN`` | prefills the add entry command with the existing glyph set of the entry specified for modification and overwriting
+* ``edit entry name/index MW/PG/UN`` | prefills the add entry command with the existing glyph set of the entry specified for modification and overwriting
 * ``import ags`` | if the /ags/gateEntries.ff file exists, all non-duplicate entries will be imported into the GDS database
 * ``set speed true/on or false/off`` | sets the GDS configuration for speed dial to on or off
 * ``set range/radius int`` | sets the GDS configuration range for wireless communication
