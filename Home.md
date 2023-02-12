@@ -18,7 +18,7 @@ The Gate Computer module requires at least Tier 2 components (and OpenOS), but T
 ## Command Bar:
 To run a command, the prefix must be entered. Multiple commands can be run in sequence (e.g. ;close HomeGate ;dial HomeGate Homiesbase). In the future, the prefix will be customizable. Note that names/glyphs with spaces must replace the spaces with underscores. Glyphs and entry names have partial recognition and are not case sensitive. 
 
-**When entering names in the command bar, replace any spaces with an underscore (_) character. For example, instead of entering "Leo Minor," enter "Leo_Minor."**
+**When entering names in the command bar, replace any spaces with an underscore (`_`) character**. For example, instead of entering "Leo Minor," enter "Leo_Minor."
 ### Commands
 * ``clear/clr/cls`` | clears the output window
 * ``dial/d name/index name/index`` | dials from gateA to gateB
