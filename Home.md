@@ -1,24 +1,24 @@
-#Welcome to the Gate-Dialing-System (GDS) Wiki
-##How To Use GDS:
+# Welcome to the Gate-Dialing-System (GDS) Wiki
+## How To Use GDS:
 GDS is a two-part system that requires the ``Client Interface`` and ``Gate Computer`` modules. The Client Interface module is designed for tablets, but can also be used on a regular computer, and the Gate Computer module is responsible for executing commands from an authorized Client Interface module.
 
-##Client Interface:
+## Client Interface:
 The Client Interface is a simple program with two lists (Database and Nearby), a command bar, and an output window. The Database list shows all known addresses, while the Nearby list displays all available GDS-controlled stargates. To dial a nearby stargate to another address, select the desired stargate from the Nearby list and the desired address from the Database list, then click Dial. To close a gate, select the desired gate from the Nearby list and click Close.
 
 To see nearby GDS-controlled stargates, click the Scan button. This will ping nearby Gate Computer modules and return the address (MW, PG, and UN) of the gate it is connected to, which will appear in the Nearby list. If the address already exists, it will be updated with any new information, otherwise it will be automatically generated with the name of the wireless card associated with the address. It is recommended to use the rename command to update automatically generated addresses.
 
 To install GDS, use the following command on an OpenOS computer with an internet card: ``pastebin run Z0KxGjih`` and follow the installation instructions. To run GDS (Client Interface or Gate Computer module), simply type ``gds`` in the command line.
 
-##GDS Client Interface Tablet:
+## GDS Client Interface Tablet:
 To use GDS on a tablet, a Tier 2 Hard Drive with OpenOS installed is required. A Tier 3 APU is recommended, but the tablet can also work with Tier 2 components such as a Tier 2 GPU and CPU. The tablet also requires a Wireless Card, Internet Card (use card capacity upgrade), and at least one Tier 2 or 2.5 Memory stick (two 2.5 sticks is recommended). Don't forget to include a keyboard if desired.
 
-##GDS Gate Computer:
+## GDS Gate Computer:
 The Gate Computer module requires at least Tier 2 components (and OpenOS), but Tier 3 is recommended for faster dialing. The Gate Computer requires one Tier 2 memory stick. A Tier 2 wireless card is also required. Once the autostart feature has been enabled, the Gate Computer will no longer require a GPU. Simply turn on the computer and the module will run. IDCs must be added manually to the ``/gds/settings.lua`` file.
 
-##Command Bar:
-To run a command, the prefix must be entered. Multiple commands can be run in sequence (e.g. ;close HomeGate ;dial HomeGate Homiesbase). In the future, the prefix will be customizable. Note that names/glyphs with spaces must replace the spaces with underscores (e.g. Leo Minor must be entered as Leo_Minor). Glyphs and entry names have partial recognition and are not case sensitive. 
+## Command Bar:
+To run a command, the prefix must be entered. Multiple commands can be run in sequence (e.g. ;close HomeGate ;dial HomeGate Homiesbase). In the future, the prefix will be customizable. Note that names/glyphs with spaces must replace the spaces with underscores. Glyphs and entry names have partial recognition and are not case sensitive. 
 
-**Due to the way the command bar text is parsed, any names must use a ``_`` character in place of any spaces.**
+**When entering names in the command bar, replace any spaces with an underscore (_) character. For example, instead of entering "Leo Minor," enter "Leo_Minor."**
 ### Commands
 * ``clear/clr/cls`` | clears the output window
 * ``dial/d name/index name/index`` | dials from gateA to gateB
