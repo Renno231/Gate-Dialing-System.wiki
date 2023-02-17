@@ -30,6 +30,6 @@ To run a command, the prefix must be entered. Multiple commands can be run in se
 * ``rename name/index name`` | renames a given entry by name or index to the provided name
 * ``edit entry name/index MW/PG/UN`` | prefills the add entry command with the existing glyph set of the entry specified for modification and overwriting
 * ``import ags`` | if the /ags/gateEntries.ff file exists, all non-duplicate entries will be imported into the GDS database
-* ``set speed true/on or false/off`` | sets the GDS configuration for speed dial to on or off
+* ``set speed number/normal`` | sets the GDS configuration for desired dial time (not always achievable) to the value specified (cannot be lower than 0) or normal (normal = 10 seconds)
 * ``set range/radius int`` | sets the GDS configuration range for wireless communication
 * ``set port/channel int`` | sets the GDS configuration for the network port (only for advanced users)
