@@ -13,10 +13,10 @@ To install GDS, use the following command on an OpenOS computer with an internet
 To use GDS on a tablet, a Tier 2 Hard Drive with OpenOS installed is required. A Tier 3 APU is recommended, but the tablet can also work with Tier 2 components such as a Tier 2 GPU and CPU. The tablet also requires a Wireless Card, Internet Card (use card capacity upgrade), and at least one Tier 2 or 2.5 Memory stick (two 2.5 sticks is recommended). Don't forget to include a keyboard if desired.
 
 ## GDS Gate Computer:
-The Gate Computer module requires at least Tier 2 components (and OpenOS), but Tier 3 is recommended for faster dialing. The Gate Computer requires one Tier 2 memory stick. A Tier 2 wireless card is also required. Once the autostart feature has been enabled, the Gate Computer will no longer require a GPU. Simply turn on the computer and the module will run. IDCs must be added manually to the ``/gds/settings.lua`` file.
+The Gate Computer module requires at least Tier 2 components (and OpenOS), but Tier 3 is recommended for faster dialing. The Gate Computer requires one Tier 2 memory stick. A Tier 2 wireless card is also required. Once the autostart feature has been enabled, the Gate Computer will no longer require a GPU. Simply turn on the computer and the module will run. Multiple IDC support has not been finished yet, it's recommended to use the Stargate on automatic mode. In the future, IDCs will need to be added manually to the ``/gds/settings.lua`` file.
 
 ## Command Bar:
-To run a command, the prefix must be entered. Multiple commands can be run in sequence (e.g. ;close HomeGate ;dial HomeGate Homiesbase). In the future, the prefix will be customizable. Note that names/glyphs with spaces must replace the spaces with underscores. Glyphs and entry names have partial recognition and are not case sensitive. 
+To run a command, the prefix must be entered. Multiple commands can be run in sequence (e.g. ;close HomeGate ;dial HomeGate Homiesbase). In the future, the prefix will be customizable. **Note:** that names/glyphs with spaces must replace the spaces with underscores. Glyphs and entry names have partial recognition and are not case sensitive. 
 
 **When entering names in the command bar, replace any spaces with an underscore (`_`) character**. For example, instead of entering "Leo Minor," enter "Leo_Minor."
 ### Commands
